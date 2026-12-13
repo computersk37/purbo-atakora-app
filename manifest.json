@@ -1,0 +1,13 @@
+{
+  "id": "/purbo-atakora-app/",
+  "name": "আমাদের পূর্ব আতাকরা",
+  "short_name": "পূর্ব আতাকরা",
+  "description": "আমাদের গ্রামের ডিজিটাল প্ল্যাটফর্ম",
+  "start_url": "/purbo-atakora-app/",
+  "scope": "/purbo-atakora-app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f8f5",
+  "theme_color": "#087443",
+  "lang": "bn"
+}
