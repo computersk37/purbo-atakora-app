@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#087443">
+
+<title>আমাদের পূর্ব আতাকরা</title>
+<meta name="description" content="আমাদের পূর্ব আতাকরা গ্রামের মানুষ, সংবাদ, ইতিহাস ও সামাজিক যোগাযোগের ডিজিটাল প্ল্যাটফর্ম।">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+ font-family:"Noto Sans Bengali",Arial,sans-serif;
+ background:#f4f8f5;
+ color:#183b2b;
+}
+
+header{
+ background:#087443;
+ color:white;
+ padding:16px;
+ text-align:center;
+}
+
+header h1{font-size:25px}
+header p{font-size:14px;margin-top:5px}
+
+nav{
+ background:white;
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:20px;
+ padding:14px 8px;
+ box-shadow:0 2px 8px #0001;
+}
+
+nav a{
+ text-decoration:none;
+ color:#087443;
+ font-weight:bold;
+ font-size:14px;
+}
+
+.hero{
+ min-height:330px;
+ background:
+ linear-gradient(#0005,#0008),
+ url("purbo-atakora-village.jpg") center/cover;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ color:white;
+ padding:25px;
+}
+
+.hero h2{font-size:34px;margin-bottom:12px}
+.hero p{font-size:17px}
+
+.hero button{
+ margin-top:22px;
+ padding:12px 25px;
+ background:#ffcf38;
+ color:#17462d;
+ border:0;
+ border-radius:25px;
+ font-size:16px;
+ font-weight:bold;
+}
+
+.container{
+ max-width:1050px;
+ margin:auto;
+ padding:25px 15px;
+}
+
+.section-title{
+ text-align:center;
+ font-size:23px;
+ color:#087443;
+ margin-bottom:20px;
+}
+
+.menu-grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:13px;
+}
+
+.menu-item{
+ background:white;
+ border-radius:15px;
+ padding:22px 8px;
+ text-align:center;
+ box-shadow:0 3px 12px #0000000c;
+ border:1px solid #e5eee7;
+}
+
+.menu-item .icon{
+ font-size:32px;
+ display:block;
+ margin-bottom:10px;
+}
+
+.menu-item h3{
+ font-size:15px;
+ color:#176b43;
+}
+
+.about{
+ background:white;
+ padding:25px;
+ border-radius:15px;
+ margin-top:30px;
+ line-height:1.9;
+ text-align:center;
+}
+
+.about h2{color:#087443;margin-bottom:12px}
+
+footer{
+ background:#075d36;
+ color:white;
+ text-align:center;
+ padding:25px 10px;
+ margin-top:30px;
+ line-height:2;
+}
+
+@media(min-width:650px){
+ .menu-grid{grid-template-columns:repeat(4,1fr)}
+ .hero{min-height:430px}
+ .hero h2{font-size:46px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌿 আমাদের পূর্ব আতাকরা</h1>
+<p>গ্রাম আমাদের, ভালোবাসা সবার ❤️</p>
+</header>
+
+<nav>
+<a href="#home">হোম</a>
+<a href="#menu">সেবাসমূহ</a>
+<a href="#about">গ্রামের পরিচিতি</a>
+<a href="#contact">যোগাযোগ</a>
+</nav>
+
+<section class="hero" id="home">
+<div>
+<h2>আমাদের পূর্ব আতাকরা</h2>
+<p>ঐতিহ্য, ভালোবাসা ও সম্প্রীতির বন্ধনে আমাদের গ্রাম</p>
+<button onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+আরও জানুন ↓
+</button>
+</div>
+</section>
+
+<main class="container" id="menu">
+
+<h2 class="section-title">🌸 আমাদের গ্রামের সেবাসমূহ</h2>
+
+<div class="menu-grid">
+
+<div class="menu-item">
+<span class="icon">👥</span>
+<h3>গ্রামের মানুষ</h3>
+</div>
+
+<div class="menu-item">
+<span class="icon">📢</span>
+<h3>গ্রামের সংবাদ</h3>
+</div>
+
+<div class="menu-item">
+<span class="icon">🩸</span>
+<h3>রক্তদাতা</h3>
+</div>
+
+<div class="menu-item">
+<span class="icon">🏫</span>
+<h3>শিক্ষাপ্রতিষ্ঠান</h3>
+</div>
+
+<div class="menu-item">
+<span class="icon">🏥</span>
+<h3>জরুরি সেবা</h3>
+</div>
+
+<div class="menu-item">
+<span class="icon">🌍</span>
+<h3>প্রবাসী কর্নার</h3>
+</div>
+
+<div class="menu-item">
+<span class="icon">📸</span>
+<h3>ছবি ও ভিডিও</h3>
+</div>
+
+<div class="menu-item">
+<span class="icon">🤝</span>
+<h3>সামাজিক সহযোগিতা</h3>
+</div>
+
+</div>
+
+<section class="about" id="about">
+<h2>আমাদের গ্রাম সম্পর্কে</h2>
+<p>
+পূর্ব আতাকরা আমাদের ভালোবাসার গ্রাম।
+এই গ্রামের মানুষের মধ্যে ঐক্য, সম্প্রীতি,
+সহযোগিতা ও ভ্রাতৃত্বের বন্ধন আরও শক্তিশালী
+করাই আমাদের এই ডিজিটাল উদ্যোগের লক্ষ্য।
+</p>
+</section>
+
+</main>
+
+<footer id="contact">
+<h3>🌿 আমাদের পূর্ব আতাকরা</h3>
+<p>গ্রাম আমাদের, ভালোবাসা সবার ❤️</p>
+<p>সবার জন্য, সবার পাশে।</p>
+<p>© <span id="year"></span> আমাদের পূর্ব আতাকরা</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
+
+</body>
+  </html>
