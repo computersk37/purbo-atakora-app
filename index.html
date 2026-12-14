@@ -3,13 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#087443">
 
 <title>আমাদের পূর্ব আতাকরা</title>
-<meta name="description" content="আমাদের পূর্ব আতাকরা গ্রামের মানুষ, সংবাদ, ইতিহাস ও সামাজিক যোগাযোগের ডিজিটাল প্ল্যাটফর্ম।">
+
+<meta name="description" content="আমাদের পূর্ব আতাকরা গ্রামের মানুষ, সংবাদ, ইতিহাস, রক্তদাতা ও সামাজিক যোগাযোগের ডিজিটাল প্ল্যাটফর্ম।">
+
+<meta name="theme-color" content="#087443">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="পূর্ব আতাকরা">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<link rel="manifest" href="/purbo-atakora-app/manifest.json">
+
+<link rel="icon" type="image/png" sizes="192x192"
+href="/purbo-atakora-app/icon-192(1).png">
+
+<link rel="apple-touch-icon"
+href="/purbo-atakora-app/icon-192(1).png">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html{
+ scroll-behavior:smooth;
+}
 
 body{
  font-family:"Noto Sans Bengali",Arial,sans-serif;
@@ -20,135 +42,174 @@ body{
 header{
  background:#087443;
  color:white;
- padding:16px;
+ padding:20px 12px;
  text-align:center;
 }
 
-header h1{font-size:25px}
-header p{font-size:14px;margin-top:5px}
+header h1{
+ font-size:27px;
+ font-weight:bold;
+}
+
+header p{
+ font-size:15px;
+ margin-top:7px;
+}
 
 nav{
  background:white;
  display:flex;
  justify-content:center;
  flex-wrap:wrap;
- gap:20px;
- padding:14px 8px;
+ gap:22px;
+ padding:15px 8px;
  box-shadow:0 2px 8px #0001;
+ position:sticky;
+ top:0;
+ z-index:10;
 }
 
 nav a{
  text-decoration:none;
  color:#087443;
  font-weight:bold;
- font-size:14px;
+ font-size:15px;
+}
+
+nav a:hover{
+ color:#e6a900;
 }
 
 .hero{
- min-height:330px;
+ min-height:430px;
  background:
- linear-gradient(#0005,#0008),
- url("purbo-atakora-village(1).jpg") center/cover;
+ linear-gradient(#0006,#0008),
+ url("/purbo-atakora-app/purbo-atakora-village(1).jpg")
+ center/cover no-repeat;
  display:flex;
  justify-content:center;
  align-items:center;
  text-align:center;
  color:white;
- padding:25px;
+ padding:30px 18px;
 }
 
-.hero h2{font-size:34px;margin-bottom:12px}
-.hero p{font-size:17px}
-
-.hero button{
- margin-top:22px;
- padding:12px 25px;
- background:#ffcf38;
- color:#17462d;
- border:0;
- border-radius:25px;
- font-size:16px;
+.hero h2{
+ font-size:36px;
+ margin-bottom:16px;
  font-weight:bold;
 }
 
+.hero p{
+ font-size:19px;
+ line-height:1.8;
+}
+
+.hero button{
+ margin-top:25px;
+ padding:15px 30px;
+ background:#ffcf38;
+ color:#17462d;
+ border:0;
+ border-radius:30px;
+ font-size:17px;
+ font-weight:bold;
+ cursor:pointer;
+}
+
 .container{
- max-width:1050px;
+ max-width:1100px;
  margin:auto;
- padding:25px 15px;
+ padding:35px 15px;
 }
 
 .section-title{
  text-align:center;
- font-size:23px;
+ font-size:25px;
  color:#087443;
- margin-bottom:20px;
+ margin-bottom:28px;
 }
 
 .menu-grid{
  display:grid;
  grid-template-columns:repeat(2,1fr);
- gap:13px;
+ gap:15px;
 }
 
 .menu-item{
  background:white;
- border-radius:15px;
- padding:22px 8px;
+ border-radius:20px;
+ padding:28px 8px;
  text-align:center;
- box-shadow:0 3px 12px #0000000c;
+ box-shadow:0 4px 15px #0000000c;
  border:1px solid #e5eee7;
+ transition:.2s;
+}
+
+.menu-item:active{
+ transform:scale(.97);
 }
 
 .menu-item .icon{
- font-size:32px;
+ font-size:40px;
  display:block;
- margin-bottom:10px;
+ margin-bottom:13px;
 }
 
 .menu-item h3{
- font-size:15px;
+ font-size:17px;
  color:#176b43;
 }
 
 .about{
  background:white;
- padding:25px;
- border-radius:15px;
- margin-top:30px;
- line-height:1.9;
+ padding:30px 20px;
+ border-radius:20px;
+ margin-top:35px;
+ line-height:2;
  text-align:center;
+ box-shadow:0 3px 12px #0000000b;
 }
 
-.about h2{color:#087443;margin-bottom:12px}
+.about h2{
+ color:#087443;
+ margin-bottom:15px;
+ font-size:24px;
+}
+
+.about p{
+ font-size:16px;
+}
 
 footer{
  background:#075d36;
  color:white;
  text-align:center;
- padding:25px 10px;
+ padding:30px 10px;
  margin-top:30px;
- line-height:2;
+ line-height:2.2;
+}
+
+footer h3{
+ font-size:22px;
 }
 
 @media(min-width:650px){
- .menu-grid{grid-template-columns:repeat(4,1fr)}
- .hero{min-height:430px}
- .hero h2{font-size:46px}
+ .menu-grid{
+  grid-template-columns:repeat(4,1fr);
+ }
+
+ .hero{
+  min-height:500px;
+ }
+
+ .hero h2{
+  font-size:48px;
+ }
 }
 </style>
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#087443">
-<meta name="mobile-web-app-capable" content="yes">
 </head>
-<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js")
-      .then(() => console.log("App ready"))
-      .catch(error => console.log(error));
-  });
-}
-</script>
+
 <body>
 
 <header>
@@ -167,6 +228,7 @@ if ("serviceWorker" in navigator) {
 <div>
 <h2>আমাদের পূর্ব আতাকরা</h2>
 <p>ঐতিহ্য, ভালোবাসা ও সম্প্রীতির বন্ধনে আমাদের গ্রাম</p>
+
 <button onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
 আরও জানুন ↓
 </button>
@@ -175,7 +237,9 @@ if ("serviceWorker" in navigator) {
 
 <main class="container" id="menu">
 
-<h2 class="section-title">🌸 আমাদের গ্রামের সেবাসমূহ</h2>
+<h2 class="section-title">
+🌸 আমাদের গ্রামের সেবাসমূহ
+</h2>
 
 <div class="menu-grid">
 
@@ -222,28 +286,50 @@ if ("serviceWorker" in navigator) {
 </div>
 
 <section class="about" id="about">
-<h2>আমাদের গ্রাম সম্পর্কে</h2>
+
+<h2>🌿 আমাদের গ্রাম সম্পর্কে</h2>
+
 <p>
 পূর্ব আতাকরা আমাদের ভালোবাসার গ্রাম।
 এই গ্রামের মানুষের মধ্যে ঐক্য, সম্প্রীতি,
 সহযোগিতা ও ভ্রাতৃত্বের বন্ধন আরও শক্তিশালী
 করাই আমাদের এই ডিজিটাল উদ্যোগের লক্ষ্য।
 </p>
-</section>
 
+</section>
 </main>
 
 <footer id="contact">
+
 <h3>🌿 আমাদের পূর্ব আতাকরা</h3>
+
 <p>গ্রাম আমাদের, ভালোবাসা সবার ❤️</p>
+
 <p>সবার জন্য, সবার পাশে।</p>
+
 <p>© <span id="year"></span> আমাদের পূর্ব আতাকরা</p>
+
 </footer>
 
 <script>
 document.getElementById("year").textContent =
 new Date().getFullYear();
+
+// Service Worker Registration
+if ("serviceWorker" in navigator) {
+ window.addEventListener("load", async function(){
+  try {
+   await navigator.serviceWorker.register(
+    "/purbo-atakora-app/sw.js",
+    {scope:"/purbo-atakora-app/"}
+   );
+   console.log("আমাদের পূর্ব আতাকরা অ্যাপ প্রস্তুত");
+  } catch(error) {
+   console.log("Service Worker Error:",error);
+  }
+ });
+}
 </script>
 
 </body>
-  </html>
+ </html>
